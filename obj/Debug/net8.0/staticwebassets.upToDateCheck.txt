@@ -1,0 +1,7 @@
+wwwroot\app.js
+wwwroot\css\site.css
+wwwroot\jquery-2.1.1.js
+wwwroot\logo.png
+wwwroot\marked.min.js
+wwwroot\style.css
+wwwroot\index.html
